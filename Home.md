@@ -16,3 +16,8 @@ v1.0.3
 ----
 - Add Deferred Deeplink support
 
+v1.0.4
+----
+- Update Android SDK 1.8.2 
+
+
