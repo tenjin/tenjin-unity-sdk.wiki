@@ -20,4 +20,9 @@ v1.0.4
 ----
 - Update Android SDK 1.8.2 
 
+v1.0.4
+----
+- Update iOS SDK 1.7.4
+- Update Android SDK 1.8.3
+
 
